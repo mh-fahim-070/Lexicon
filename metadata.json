@@ -1,0 +1,6 @@
+{
+  "name": "Computer Vision and OCR",
+  "description": "An elegant, full-stack application to extract, analyze, and structure text and data from images, receipts, and documents using advanced computer vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
